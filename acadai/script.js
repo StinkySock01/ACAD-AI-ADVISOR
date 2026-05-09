@@ -1,7 +1,3 @@
-// ===========================
-// AcadAI — Full Script
-// ===========================
-
 // ---- DEMO ACCOUNT ----
 const DEMO = { firstName:'Maria', lastName:'Santos', studentId:'2024-00123', email:'maria.santos@uni.edu', password:'password123', course:'BS Computer Science', year:'3rd Year', section:'A' };
 
